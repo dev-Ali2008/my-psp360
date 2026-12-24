@@ -15,3 +15,5 @@ For the latest source code, see our github page.
 For build instructions and other development tutorials, see the wiki.
 
 Version 2.0.1 on Xbox 360 😸
+
+fork from https://github.com/zzikozz/ppsspp-360 🌹❤️
