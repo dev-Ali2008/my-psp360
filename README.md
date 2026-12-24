@@ -1,6 +1,7 @@
 # PPSSPP - a fast and portable PSP emulator
 
 Written by Henrik Rydgård
+
 Port for Xbox 360  by dev-Ali2008
 
 Originally released under the GPL 2.0 (and later) in November 2012
